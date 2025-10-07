@@ -1,0 +1,17 @@
+1) AGREGAÇÃO:
+
+   Universidade e Professor
+   time de futebol e jogadores
+
+
+   COMPOSIÇÃO:
+   Casa e Cômodos
+   Computador e Processador
+
+2) A classe não pode ser estendida herdada.
+   O atributo deve ser inicializado uma única vez 
+   e não pode ser modificado depois.
+
+3) Atributos estáticos são compartilhados por todas as instâncias.
+
+4) equals() e hashCode()
